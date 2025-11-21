@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+
+	<!-- 
+		
+		Instruções para manipular os arquivos. 
+
+		1. Abra o arquivo index.html no seu editor de código.
+		2. Customize o conteúdo do arquivo index.html de acordo com as suas necessidades.
+		3. Altere a foto, o favicon e o título do site.
+		4. O arquivo bootstrap possui variados temas de cores, escolha o que mais lhe agradar. (Olhar a pasta assets/css.)
+		5. Linkedin e GitHub são apenas exemplos de redes sociais, sinta-se livre para adicionar outras redes sociais.
+		6. Adicione um link para o seu currículo em PDF. (Dica: Utilize o Google Drive para hospedar o arquivo PDF e compartilhar o link.)
+		7. Para as barras de afinidades com as tecnologias, você pode alterar o nome da tecnologia e a porcentagem de afinidade. Procure pela classe "progress-bar" e altere o valor de width. (Dica: A porcentagem é um valor entre 0 e 100.)
+		8. Salve o arquivo e abra o arquivo index.html no seu navegador para visualizar o site.
+		9. Subir no GitHub. 
+		10. Publicar utilizando o GitHub Pages. (Tutorial: https://www.alura.com.br/artigos/como-colocar-projeto-no-ar-com-github-pages/)
+		11. Compartilhar o link do seu site com a professora Adriana através da Planilha. 
+		12. Parabéns! Você concluiu o desafio.
+
+	-->
+
+
+<head>
+	<title>Marcos Laviola: Mapa de Carreira</title>
+
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="">
+	<meta name="author" content="">
+	<link rel="shortcut icon" href="favicon.ico">
+
+	<!-- Google Font -->
+	<link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700,900" rel="stylesheet">
+
+	<!-- FontAwesome JS-->
+	<script defer src="assets/fontawesome/js/all.min.js"></script>
+
+	<!-- Theme CSS -->
+	<link id="theme-style" rel="stylesheet" href="assets/css/bootstrap-5.css">
+
+</head>
+
+<body>
+
+	<article class="resume-wrapper text-center position-relative">
+		<div class="resume-wrapper-inner mx-auto text-start bg-white shadow-lg">
+			<header class="resume-header pt-4 pt-md-0">
+				<div class="row">
+					<div class="col-block col-md-auto resume-picture-holder text-center text-md-start">
+						<img class="picture" src="assets/images/profile.jpg" alt="">
+					</div>
+					<div class="col">
+						<div class="row p-4 justify-content-center justify-content-md-between">
+							<div class="primary-info col-auto">
+								<h1 class="name mt-0 mb-1 text-white text-uppercase text-uppercase">Marcos Laviola</h1>
+								<div class="title mb-3">Dev Mobile e Backend</div>
+								<ul class="list-unstyled">
+									<li class="mb-2">
+										<a class="text-link" href="mailto:marcoshenriquelaviola@gmail.com">
+											<i class="far fa-envelope fa-fw me-2" data-fa-transform="grow-3"></i>
+											marcoshenriquelaviola@gmail.com
+										</a>
+									</li>
+								</ul>
+							</div>
+							<div class="secondary-info col-auto mt-2">
+								<ul class="resume-social list-unstyled">
+									<li class="mb-3"><a class="text-link" href="https://www.linkedin.com/in/marcoslaviola/"target="_blank"> 
+											<span class="fa-container text-center me-2">
+												<i
+													class="fab fa-linkedin-in fa-fw"></i></span>marcoslaviola</a>
+									</li>
+									<li class="mb-3">
+										<a class="text-link" href="https://github.com/MarcosLaviola"target="_blank">
+											<span class="fa-container text-center me-2">
+												<i class="fab fa-github-alt fa-fw"></i></span>MarcosLaviola	
+										</a>
+									</li>
+
+								</ul>
+							</div>
+						</div>
+
+					</div>
+				</div>
+			</header>
+			<div class="resume-body p-5">
+				<section class="resume-section summary-section mb-5">
+					<h2 class="resume-section-title text-uppercase font-weight-bold pb-3 mb-3">Prazer em te conhecer</h2>
+					<div class="resume-section-content">
+						<p class="mb-0"> Nos últimos 5 anos, mergulhei de cabeça em campanhas digitais com foco em performance. 
+							Trabalhei junto com gigantes como Google e Meta, mas o que mais me move é traduzir números em decisões 
+							inteligentes que fazem sentido no mundo real.
+							Uso machine learning, Python e SQL como aliados pra entender padrões, prever comportamento e fugir do achismo.
+							Atualmente, estou aprofundando minha bagagem em TI, fazendo o curso profissionalizante PROA com ênfase em Kotlin 
+							e cursando Sistemas da Informação no Senac, porque vejo tecnologia e marketing como uma coisa só. Pra mim, entender 
+							o código por trás da interface é o que vai separar o básico do relevante nos próximos anos.
+							Se você também acredita em estratégia com personalidade, performance com propósito e inovação com pé no chão, 
+							vamos conectar.</p>
+
+						<!-- Altere o link para um PDF do seu Curriculo -->
+						<a class="btn" href="https://drive.google.com/file/d/1HedyHmHb7MnCO5OPR64azQ9botG9bBA_/view?usp=drive_link">Baixar o meu CV</a>
+					</div>
+				</section>
+				<div class="row">
+					<div class="col-lg-9">
+						<section class="resume-section experience-section mb-5">
+							<h2 class="resume-section-title text-uppercase font-weight-bold pb-3 mb-3">Mapa de Carreira
+							</h2>
+							<div class="resume-section-content">
+								<div class="resume-timeline position-relative">
+									<article class="resume-timeline-item position-relative pb-5">
+
+										<div class="resume-timeline-item-header mb-2">
+											<div class="d-flex flex-column flex-md-row">
+												<h3 class="resume-position-title font-weight-bold mb-1">Estagiario
+													
+												</h3>
+											</div>
+										</div>
+										<div class="resume-timeline-item-desc">
+											<p>Quero me desenvolver em uma empresa que respeito, uma empresa
+												que esteja no centro da tecnologia, aonde terei a oportunidade
+												de evoluir tanto como profissional quanto pessoa.</p>
+											</p>
+											<h4 class="resume-timeline-item-desc-heading font-weight-bold">
+												Soft Skills exigidas para essa carreira:
+											</h4>
+											<ul>
+												<li>Comunicação.</li>
+												<li>Responsabilidade.</li>
+												<li>Curiosidade.</li>
+												<li>Proatividade.</li>
+											</ul>
+											<h4 class="resume-timeline-item-desc-heading font-weight-bold">
+												Roadmap de Aprendizado:</h4>
+											</h4>
+											<ul class="list-inline">
+												<li class="list-inline-item">
+													<span class="badge bg-secondary badge-pill">Java</span>
+												</li>
+												<li class="list-inline-item"><span
+														class="badge bg-secondary badge-pill">Python</span></li>
+												<li class="list-inline-item"><span
+														class="badge bg-secondary badge-pill">Kotlin</span></li>
+												<li class="list-inline-item"><span
+														class="badge bg-secondary badge-pill">Mongo</span></li>
+												<li class="list-inline-item"><span
+														class="badge bg-secondary badge-pill">HTML/SASS</span></li>
+												<li class="list-inline-item"><span
+														class="badge bg-secondary badge-pill">MySQL</span></li>
+											</ul>
+										</div>
+
+									</article>
+
+									<article class="resume-timeline-item position-relative pb-5">
+
+										<div class="resume-timeline-item-header mb-2">
+											<div class="d-flex flex-column flex-md-row">
+												<h3 class="resume-position-title font-weight-bold mb-1">Pleno Software
+													Developer</h3>
+											</div>
+										</div>
+										<div class="resume-timeline-item-desc">
+											<p>Eu trabalho como desenvolvedor pleno, então basicamente sou responsável 
+												por desenvolver e manter aplicações, desde o planejamento das funcionalidades 
+												até a implementação e correção de problemas. No dia a dia, escrevo código, 
+												reviso o trabalho de outros desenvolvedores e colaboro com o time para definir as 
+												melhores soluções técnicas. Também ajudo colegas mais juniores quando precisam de 
+												suporte e busco melhorar a performance e a qualidade do sistema. Tenho uma boa 
+												autonomia nas tarefas e participo ativamente nas decisões sobre arquitetura e boas 
+												práticas do projeto.</p>
+											<h4 class="resume-timeline-item-desc-heading font-weight-bold">
+												Soft Skills exigidas para essa carreira:
+											</h4>
+											<ul>
+												<li>Pensamento crítico.</li>
+												<li>Comunicação.</li>
+												<li>Trabalho em equipe.</li>
+												<li>Resiliencia.</li>
+											</ul>
+											<h4 class="resume-timeline-item-desc-heading font-weight-bold">
+												Roadmap de Aprendizado:</h4>
+											<ul class="list-inline">
+												<li class="list-inline-item"><span
+														class="badge bg-secondary badge-pill">React</span></li>
+												<li class="list-inline-item"><span
+														class="badge bg-secondary badge-pill">Redux</span></li>
+												<li class="list-inline-item"><span
+														class="badge bg-secondary badge-pill">Django</span></li>
+												<li class="list-inline-item"><span
+														class="badge bg-secondary badge-pill">Webpack</span></li>
+												<li class="list-inline-item"><span
+														class="badge bg-secondary badge-pill">HTML/SASS</span></li>
+												<li class="list-inline-item"><span
+														class="badge bg-secondary badge-pill">CSS</span></li>
+											</ul>
+										</div>
+
+									</article>
+
+									<article class="resume-timeline-item position-relative pb-5">
+
+										<div class="resume-timeline-item-header mb-2">
+											<div class="d-flex flex-column flex-md-row">
+												<h3 class="resume-position-title font-weight-bold mb-1">TechLead
+												</h3>
+
+											</div>
+										</div>
+										<div class="resume-timeline-item-desc">
+											<p>Atualmente atuo como Tech Lead, sendo responsável por guiar tecnicamente o time de desenvolvimento. 
+												Meu papel envolve definir arquiteturas, revisar código, garantir boas práticas e alinhar as soluções 
+												técnicas com as necessidades do negócio. Além de contribuir diretamente no código, eu apoio o 
+												crescimento dos desenvolvedores, facilito a comunicação entre áreas e ajudo a manter o time 
+												produtivo e alinhado em torno dos mesmos objetivos. Também participo das decisões estratégicas de 
+												tecnologia, ajudando a escolher ferramentas, frameworks e padrões que tragam eficiência e escalabilidade 
+												para os projetos.</p>
+											<h4 class="resume-timeline-item-desc-heading font-weight-bold">
+												Soft Skills exigidas para essa carreira:
+											</h4>
+											<ul>
+												<li>Liderança técnica.</li>
+												<li>Visão sistêmica.</li>
+												<li>Tomada de decisão.</li>
+												<li>Mentoria e empatia.</li>
+											</ul>
+											<h4 class="resume-timeline-item-desc-heading font-weight-bold">
+												Roadmap de Aprendizado:</h4>
+											<ul class="list-inline">
+												<li class="list-inline-item"><span
+														class="badge bg-secondary badge-pill">AWS</span></li>
+												<li class="list-inline-item"><span
+														class="badge bg-secondary badge-pill">NoSQL</span></li>
+												<li class="list-inline-item"><span
+														class="badge bg-secondary badge-pill">Secure Coding</span></li>
+												<li class="list-inline-item"><span
+														class="badge bg-secondary badge-pill">Require.js</span></li>
+												<li class="list-inline-item"><span
+														class="badge bg-secondary badge-pill">.NET</span></li>
+											</ul>
+										</div>
+
+									</article>
+
+									<article class="resume-timeline-item position-relative">
+
+										<div class="resume-timeline-item-header mb-2">
+											<div class="d-flex flex-column flex-md-row">
+												<h3 class="resume-position-title font-weight-bold mb-1">
+													Diretor de Tecnologia (CTO)
+												</h3>
+											</div>
+										</div>
+										<div class="resume-timeline-item-desc">
+											<p>Atuo como Diretor de Tecnologia, sendo responsável por definir a visão técnica e 
+												estratégica da área de tecnologia da empresa. Meu papel é garantir que as soluções 
+												desenvolvidas estejam alinhadas aos objetivos do negócio e que a equipe de engenharia 
+												tenha estrutura, processos e cultura para entregar com qualidade e inovação. Trabalho próximo 
+												aos times de produto, negócios e operações para definir prioridades, orientar líderes técnicos 
+												(como Tech Leads e Engenheiros Seniores) e planejar a evolução da arquitetura e da infraestrutura 
+												da companhia. Também participo da definição do roadmap tecnológico, da contratação e do 
+												desenvolvimento de talentos, além de representar a área de tecnologia em decisões executivas.</p>
+											<h4 class="resume-timeline-item-desc-heading font-weight-bold">
+												Soft Skills exigidas para essa carreira:
+											</h4>
+											<ul>
+												<li>Visão estratégica.</li>
+												<li>Liderança inspiradora.</li>
+												<li>Gestão organizacional.</li>
+												<li>Gestão de mudança.</li>
+											</ul>
+											<h4 class="resume-timeline-item-desc-heading font-weight-bold">
+												Roadmap de Aprendizado:</h4>
+											<ul class="list-inline">
+												<li class="list-inline-item"><span
+														class="badge bg-secondary badge-pill">Kanban</span></li>
+												<li class="list-inline-item"><span
+														class="badge bg-secondary badge-pill">jQuery</span></li>
+												<li class="list-inline-item"><span
+														class="badge bg-secondary badge-pill">Azure</span></li>
+												<li class="list-inline-item"><span
+														class="badge bg-secondary badge-pill">Scrum</span></li>
+											</ul>
+										</div>
+									</article>
+								</div>
+							</div>
+						</section>
+					</div>
+					<div class="col-lg-3">
+						<section class="resume-section skills-section mb-5">
+							<h2 class="resume-section-title text-uppercase font-weight-bold pb-3 mb-3">Hard
+								Skills</h2>
+							<p>Afinidade com as seguintes tecnologias e técnicas:</p>
+							<div class="resume-section-content">
+								<div class="resume-skill-item">
+									<h4 class="resume-skills-cat font-weight-bold">Frontend</h4>
+									<ul class="list-unstyled mb-4">
+										<li class="mb-2">
+											<div class="resume-skill-name">Angular</div>
+											<div class="progress resume-progress">
+												<div class="progress-bar theme-progress-bar-dark" role="progressbar"
+													style="width: 98%" aria-valuenow="25" aria-valuemin="0"
+													aria-valuemax="100"></div>
+											</div>
+										</li>
+										<li class="mb-2">
+											<div class="resume-skill-name">React</div>
+											<div class="progress resume-progress">
+												<div class="progress-bar theme-progress-bar-dark" role="progressbar"
+													style="width: 94%" aria-valuenow="25" aria-valuemin="0"
+													aria-valuemax="100"></div>
+											</div>
+										</li>
+										<li class="mb-2">
+											<div class="resume-skill-name">JavaScript</div>
+											<div class="progress resume-progress">
+												<div class="progress-bar theme-progress-bar-dark" role="progressbar"
+													style="width: 96%" aria-valuenow="25" aria-valuemin="0"
+													aria-valuemax="100"></div>
+											</div>
+										</li>
+
+										<li class="mb-2">
+											<div class="resume-skill-name">Node.js</div>
+											<div class="progress resume-progress">
+												<div class="progress-bar theme-progress-bar-dark" role="progressbar"
+													style="width: 90%" aria-valuenow="25" aria-valuemin="0"
+													aria-valuemax="100"></div>
+											</div>
+										</li>
+										<li class="mb-2">
+											<div class="resume-skill-name">HTML/CSS/SASS/LESS</div>
+											<div class="progress resume-progress">
+												<div class="progress-bar theme-progress-bar-dark" role="progressbar"
+													style="width: 96%" aria-valuenow="25" aria-valuemin="0"
+													aria-valuemax="100"></div>
+											</div>
+										</li>
+									</ul>
+								</div>
+
+								<div class="resume-skill-item">
+									<h4 class="resume-skills-cat font-weight-bold">Backend</h4>
+									<ul class="list-unstyled">
+										<li class="mb-2">
+											<div class="resume-skill-name">Python/Django</div>
+											<div class="progress resume-progress">
+												<div class="progress-bar theme-progress-bar-dark" role="progressbar"
+													style="width: 78%" aria-valuenow="25" aria-valuemin="0"
+													aria-valuemax="100"></div>
+											</div>
+										</li>
+										<li class="mb-2">
+											<div class="resume-skill-name">Ruby/Rails</div>
+											<div class="progress resume-progress">
+												<div class="progress-bar theme-progress-bar-dark" role="progressbar"
+													style="width: 92%" aria-valuenow="25" aria-valuemin="0"
+													aria-valuemax="100"></div>
+											</div>
+										</li>
+										<li class="mb-2">
+											<div class="resume-skill-name">Kotlin</div>
+											<div class="progress resume-progress">
+												<div class="progress-bar theme-progress-bar-dark" role="progressbar"
+													style="width: 97%" aria-valuenow="25" aria-valuemin="0"
+													aria-valuemax="100"></div>
+											</div>
+										</li>
+										<li class="mb-2">
+											<div class="resume-skill-name">WordPress</div>
+											<div class="progress resume-progress">
+												<div class="progress-bar theme-progress-bar-dark" role="progressbar"
+													style="width: 82%" aria-valuenow="25" aria-valuemin="0"
+													aria-valuemax="100"></div>
+											</div>
+										</li>
+									</ul>
+								</div>
+
+								<div class="resume-skill-item">
+									<h4 class="resume-skills-cat font-weight-bold">Outras</h4>
+									<ul class="list-inline">
+										<li class="list-inline-item"><span class="badge badge-light">DevOps</span></li>
+										<li class="list-inline-item"><span class="badge badge-light">Code Review</span>
+										</li>
+										<li class="list-inline-item"><span class="badge badge-light">Git</span></li>
+										<li class="list-inline-item"><span class="badge badge-light">Unit Testing</span>
+										</li>
+										<li class="list-inline-item"><span class="badge badge-light">C#</span>
+										</li>
+										<li class="list-inline-item"><span class="badge badge-light">Sketch</span></li>
+										<li class="list-inline-item"><span class="badge badge-light">Logica de Programação</span>
+										</li>
+										<li class="list-inline-item"><span class="badge badge-light">WordPress</span>
+										</li>
+										<li class="list-inline-item"><span class="badge badge-light">CSS</span></li>
+									</ul>
+								</div>
+							</div>
+						</section>
+
+						<section class="resume-section language-section mb-5">
+							<h2 class="resume-section-title text-uppercase font-weight-bold pb-3 mb-3">Idiomas</h2>
+							<div class="resume-section-content">
+								<ul class="list-unstyled resume-lang-list">
+									<li class="mb-2"><span class="resume-lang-name font-weight-bold">Português</span>
+										<small class="text-muted font-weight-normal">(Nativo)</small>
+									</li>
+									<li class="mb-2 align-middle"><span
+											class="resume-lang-name font-weight-bold">Inglês</span> <small
+											class="text-muted font-weight-normal">(Avançado)</small></li>
+									<li><span class="resume-lang-name font-weight-bold">Espanhol</span> <small
+											class="text-muted font-weight-normal">(Básico)</small></li>
+								</ul>
+							</div>
+						</section>
+
+					</div>
+				</div>
+			</div>
+		</div>
+	</article>
+</body>
+
+</html>
